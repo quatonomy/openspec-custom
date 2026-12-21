@@ -13,6 +13,12 @@
 
 ## HOW TO USE
 
+### 0.1 Recommendations
+**Artifact Management**
+- Manage artifact in a new branch
+- Once the change has been executed, verified and signed off for production then delete the branch
+- If converting proposal into Linear issues, then artifacts do not need to be archived for extended periods of time or merged into the main branch, the issues should represent the change entirely
+- This will prevent cross-team confusiong over artifacts and remove any conflicts when merging in updates to the monorepo
 ### 1. Explore
 ````/openspec-explore````
 - Assists in taking idea and forming high level view of change before starting a formal proposal
