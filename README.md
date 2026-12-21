@@ -2,7 +2,8 @@
 ## INSTALL
 
 #### MacOS
-````brew install openspec````
+1. ````brew install openspec````
+2. **Optional**: Place a copy of templates/team-definitions.md under src/ to assist with context when working with multiple repo's.
 
 #### Windows
 1. Throw out Windows machine
