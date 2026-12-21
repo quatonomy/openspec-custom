@@ -4,6 +4,7 @@
 #### MacOS
 1. ````brew install openspec````
 2. **Optional**: Place a copy of templates/team-definitions.md under src/ to assist with context when working with multiple repo's.
+3. **Optional**: Connect Linear MCP.
 
 #### Windows
 1. Throw out Windows machine

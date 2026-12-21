@@ -1,5 +1,5 @@
 ---
-name: create-linear-issues
+name: propsal-to-linear
 description: Create Linear issues from the OpenSpec proposal.
 ---
 
