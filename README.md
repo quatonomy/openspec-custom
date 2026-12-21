@@ -22,6 +22,11 @@
 - Prompts for clarification of change
 - Constructs specs, proposal, design and tasks
 
+#### Optional:
+
+````/proposal-to-linear````
+- Saved prompt to turn the OpenSpec proposal into Linear Issues
+
 ### 3. Develop
 - Use AI to help constuct high quality code layers
 - Do not hand over coding tasks entirely to AI
