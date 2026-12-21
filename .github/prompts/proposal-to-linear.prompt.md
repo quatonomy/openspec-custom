@@ -15,6 +15,7 @@ For each task:
 3. Include numbered (functional requirements) success criteria using `SC-1`, `SC-2`, and so on, restarting at `SC-1` for each issue. Make each criterion observable and independently pass/fail verifiable. Include how to verify it where that is not self-evident.
 4. Do not invent requirements or success criteria. If the task lacks enough detail to write useful, verifiable criteria, flag what is missing to the user rather than guessing before proceeding.
 5. Form non-functional requirements based on existing documentation.
+6. The OpenSpec proposal artifact in the form of a changes/ or archive/ will not be permanent, it will be deleted once the implementation is signed off for production therefore any necessary information should be captured in the Linear issues rather than relying on the artifact as a source of truth.
 
 Linear placement:
 - If a project is provided, associate the issues with it.
